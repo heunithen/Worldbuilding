@@ -33,3 +33,20 @@ La biblioteca operativa se registra en el proyecto Supabase de Worldbuilding. Se
 ## Procedencia
 
 Repositorio de origen: https://github.com/heunithen/Compendio-de-reglas-
+
+
+## Erratas oficiales verificadas
+
+[ERRATAS_OFICIALES.json](./ERRATAS_OFICIALES.json) registra 46 correcciones oficiales vigentes consultadas el 30 de diciembre de 2026:
+
+- Player's Handbook (2024): 20 correcciones, errata versión 2.0, actualizada el 7 de octubre de 2026.
+- Dungeon Master's Guide (2024): 2 correcciones, errata versión 1.0, actualizada el 16 de abril de 2025.
+- Monster Manual (2025): 24 correcciones, errata versión 1.0, actualizada el 16 de abril de 2025.
+
+Las erratas se guardan como una capa independiente en Supabase (tabla system_errata) y prevalecen sobre el texto base cuando afectan una regla. El texto original no se sobrescribe. Cada registro conserva el enlace a la página oficial y al PDF de erratas.
+
+Fuentes oficiales:
+- [Índice Sage Advice & Errata](https://www.dndbeyond.com/sources/dnd/sae)
+- [Errata Player's Handbook](https://www.dndbeyond.com/sources/dnd/sae/players-handbook)
+- [Errata Dungeon Master's Guide](https://www.dndbeyond.com/sources/dnd/sae/dungeon-masters-guide)
+- [Errata Monster Manual](https://www.dndbeyond.com/sources/dnd/sae/monster-manual)
