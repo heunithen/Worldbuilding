@@ -1,0 +1,175 @@
+WORLD BUILDING — TRANSCRIPCIÓN DE SESIÓN
+==========================================
+
+IDENTIFICACIÓN
+--------------
+ID de sesión:
+Mundo:
+Campaña:
+Sistema:
+Edición / versión de reglas:
+Número de sesión:
+Fecha:
+Estado: EN CURSO
+Último turno:
+Última intervención:
+
+PERSONAJES ASIGNADOS
+--------------------
+JUGADOR_1 — Prudente
+Personaje:
+ID de personaje:
+
+JUGADOR_2 — Decidido
+Personaje:
+ID de personaje:
+
+JUGADOR_3 — Curioso
+Personaje:
+ID de personaje:
+
+JUGADOR_4 — Colaborador
+Personaje:
+ID de personaje:
+
+
+TRANSCRIPCIÓN ÍNTEGRA
+=====================
+
+[INTERCAMBIO 0001]
+[ TURNO T0001 ]
+
+[INTERVENCIÓN I0001]
+Emisor: DIRECTOR
+Personaje: No aplica
+Fase: ESCENA
+Contenido íntegro:
+"""
+[Copiar aquí el mensaje completo del Director.]
+"""
+
+[INTERVENCIÓN I0002]
+Emisor: JUGADOR_1
+Jugador: Prudente
+Personaje:
+Fase: DECLARACIÓN
+Contenido íntegro:
+"""
+[Copiar aquí el mensaje completo del jugador.]
+"""
+
+[INTERVENCIÓN I0003]
+Emisor: JUGADOR_2
+Jugador: Decidido
+Personaje:
+Fase: DECLARACIÓN
+Contenido íntegro:
+"""
+[Copiar aquí el mensaje completo del jugador.]
+"""
+
+[INTERVENCIÓN I0004]
+Emisor: JUGADOR_3
+Jugador: Curioso
+Personaje:
+Fase: DECLARACIÓN
+Contenido íntegro:
+"""
+[Copiar aquí el mensaje completo del jugador.]
+"""
+
+[INTERVENCIÓN I0005]
+Emisor: JUGADOR_4
+Jugador: Colaborador
+Personaje:
+Fase: DECLARACIÓN
+Contenido íntegro:
+"""
+[Copiar aquí el mensaje completo del jugador.]
+"""
+
+[INTERVENCIÓN I0006]
+Emisor: DIRECTOR
+Personaje: No aplica
+Fase: RESOLUCIÓN
+Contenido íntegro:
+"""
+[Copiar aquí la resolución completa del Director. No añadir consecuencias que no haya indicado.]
+"""
+
+[FIN DEL TURNO T0001]
+Estado: RESUELTO / PENDIENTE
+Notas estrictamente operativas:
+
+
+[INTERCAMBIO 0002]
+[ TURNO T0002 ]
+
+[Continuar con intervenciones I0007, I0008... y el siguiente turno T0002.]
+
+
+ÍNDICE DE TIRADAS
+=================
+
+[TIRADA R0001]
+Intervención asociada:
+Solicitante:
+Personaje:
+Motivo:
+Dados:
+Resultados individuales:
+Modificadores:
+Origen de cada modificador:
+Total:
+Dificultad indicada:
+Resultado comunicado por el Director:
+
+[Agregar una entrada por cada tirada real. No duplicar aquí el texto de la intervención: esta sección es solo un índice.]
+
+
+ENCUENTROS Y GRILLAS
+====================
+
+[ENCUENTRO C0001]
+ID de encuentro en Supabase:
+Estado:
+Dimensiones indicadas por el Director:
+Leyenda:
+Terreno:
+Iniciativa:
+Participantes y posiciones iniciales:
+
+GRILLA / ESTADO CONFIRMADO
+[Representar aquí la grilla textual vigente.]
+
+REGISTRO DE CAMBIOS
+- Turno:
+- Acción declarada:
+- Resolución del Director:
+- Posición / estado confirmado después de la resolución:
+
+[Conservar cada actualización de grilla en la cronología. Este bloque funciona como índice del estado más reciente.]
+
+
+CORRECCIONES Y ANOTACIONES POSTERIORES
+======================================
+
+[ANOTACIÓN A0001]
+Fecha:
+Intervención relacionada:
+Tipo: CORRECCIÓN / ACLARACIÓN / REFERENCIA
+Detalle:
+[No borrar ni reescribir silenciosamente el mensaje original.]
+
+
+CIERRE DE SESIÓN
+================
+
+Estado: EN CURSO / CERRADA
+Último turno:
+Última intervención:
+Encuentros activos:
+Encuentros concluidos:
+Pendientes indicados expresamente por el Director:
+Referencias a registros persistentes de Supabase:
+Observaciones de integridad:
