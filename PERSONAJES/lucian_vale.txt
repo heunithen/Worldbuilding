@@ -1,0 +1,35 @@
+# Lucian Vale
+
+Jugador: Andrés (Decidido)
+Especie: Aasimar. Clase: Paladín 1. Trasfondo: Acólito.
+Función: combatiente de apoyo y curación.
+
+## Características
+FUE 15 (+2), DES 10 (+0), CON 12 (+1), INT 8 (-1), SAB 14 (+2), CAR 17 (+3).
+Conjunto estándar 15, 14, 13, 12, 10, 8; ajustes del trasfondo +2 Carisma y +1 Sabiduría.
+
+## Estadísticas
+PG 11/11 (1d10). CA 18 con cota de malla y escudo. Iniciativa +0. Velocidad 9 m. Competencia +2.
+Salvaciones: Sabiduría +4, Carisma +5.
+Habilidades: Atletismo +4, Persuasión +5, Perspicacia +4, Religión +1.
+
+## Rasgos
+- Imponer las manos: reserva de 5 PG por descanso largo; acción adicional para curar; puede gastar 5 puntos para eliminar Envenenado.
+- Lanzamiento de conjuros: dos espacios de nivel 1 y dos conjuros preparados.
+- Maestría: espada larga (Sap), jabalina (Slow).
+- Iniciado en la magia (clérigo): trucos Guía y Llama sagrada; Santuario una vez gratis por descanso largo; aptitud Carisma.
+- Aasimar: Manos curativas (2d4 PG, una vez por descanso largo); truco Luz; resistencia a daño necrótico y radiante; visión en la oscuridad 18 m. Revelación celestial desde nivel 3.
+
+## Magia
+Preparados: Bendición y Curar heridas. Espacios: 2 de nivel 1.
+Aptitud Carisma; CD 13; ataque de conjuro +5.
+Trucos de la dote: Guía y Llama sagrada. Conjuro de la dote: Santuario.
+
+## Ataques y equipo
+Espada larga +4, 1d8+2 cortante (Sap). Jabalina +4, 1d6+2 perforante, alcance 9/36 m (Slow).
+Cota de malla, escudo, espada larga, 6 jabalinas, símbolo sagrado, paquete de sacerdote, suministros de calígrafo, libro de oraciones, 10 hojas de pergamino y túnica.
+Dinero: 17 po. Idiomas: común, celestial y enano.
+
+Deidad, orden religiosa y procedencia quedan por definir durante la partida.
+
+Referencias: Manual del Jugador 2024, Paladín pp. 157–160; Acólito p. 178; Aasimar pp. 188–189; Iniciado en la magia, capítulo 5.
