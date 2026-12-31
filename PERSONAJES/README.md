@@ -9,4 +9,4 @@ Fichas de los cuatro personajes jugadores de la campaña inicial de Mundo sin no
 | Martín | Kael Thorn | Elfo de los bosques | Pícaro | 1 |
 | Sebastián | Elias Ward | Humano | Clérigo | 1 |
 
-La ambientación, procedencia, deidades, relaciones y biografías concretas no se presuponen: se establecerán durante el juego bajo la autoridad del Director. Las fichas operativas también están guardadas en Supabase.
+La ambientación, procedencia, deidades, relaciones y biografías concretas no se presuponen: se establecerán durante el juego bajo la autoridad del Director. Las fichas operativas también están guardadas en Supabase. La ficha de Kael tiene pendiente elegir el idioma adicional concedido por su rasgo de pícaro.
