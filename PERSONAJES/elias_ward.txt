@@ -1,0 +1,35 @@
+# Elias Ward
+
+Jugador: Sebastián (Colaborador)
+Especie: Humano. Clase: Clérigo 1. Trasfondo: Ermitaño.
+Función: sanación, protección y apoyo mágico.
+
+## Características
+FUE 13 (+1), DES 12 (+1), CON 15 (+2), INT 10 (+0), SAB 17 (+3), CAR 8 (-1).
+Conjunto estándar 15, 14, 13, 12, 10, 8; ajustes del trasfondo +2 Sabiduría y +1 Constitución.
+
+## Estadísticas
+PG 10/10 (1d8). CA 17 con armadura de escamas y escudo. Iniciativa +3 (incluye Alerta). Velocidad 9 m. Competencia +2.
+Salvaciones: Sabiduría +5, Carisma +1.
+Habilidades: Historia +2, Medicina +5, Perspicacia +5, Persuasión +1, Religión +5, Conocimiento arcano +3.
+
+## Rasgos
+- Lanzamiento de conjuros: cuatro trucos, cuatro conjuros preparados y dos espacios de nivel 1.
+- Orden divina Taumaturgo: un truco adicional de clérigo; +3 a pruebas de Inteligencia de Conocimiento arcano y Religión.
+- Sanador: dote de origen del Ermitaño.
+- Alerta: dote de origen adicional humana; suma competencia a iniciativa y puede intercambiar iniciativa con un aliado dispuesto.
+- Humano: competencia adicional en Historia; obtiene Inspiración heroica al terminar un descanso largo; una dote de origen adicional.
+
+## Magia
+Trucos: Guía, Llama sagrada, Salvaguardia contra la muerte y Taumaturgia.
+Preparados: Bendición, Curar heridas, Proyectil guiado y Palabra de curación.
+Espacios: 2 de nivel 1. Aptitud Sabiduría; CD 13; ataque +5.
+
+## Ataques y equipo
+Maza +3, 1d6+1 contundente. Llama sagrada: CD 13, 1d8 radiante, salvación de Destreza.
+Armadura de escamas, escudo, maza, símbolo sagrado, paquete de sacerdote, bastón, útiles de herborista, 3 frascos de aceite, lámpara, libro de filosofía, petate y ropas de viaje.
+Dinero: 23 po. Idiomas: común, celestial y mediano.
+
+Deidad, creencias concretas y procedencia quedan por definir durante la partida.
+
+Referencias: Manual del Jugador 2024, Clérigo pp. 81–84; Ermitaño p. 182; Humano pp. 189–190; dotes Sanador y Alerta, capítulo 5.
