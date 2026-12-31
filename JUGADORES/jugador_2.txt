@@ -1,6 +1,7 @@
-JUGADOR 2 — DECIDIDO
+JUGADOR 2 — ANDRÉS
 
 IDENTIDAD PERMANENTE
+Nombre: Andrés
 Número: 2
 Personalidad: Decidido
 
