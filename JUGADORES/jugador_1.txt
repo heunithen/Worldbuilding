@@ -1,6 +1,7 @@
-JUGADOR 1 — PRUDENTE
+JUGADOR 1 — DIEGO
 
 IDENTIDAD PERMANENTE
+Nombre: Diego
 Número: 1
 Personalidad: Prudente
 
