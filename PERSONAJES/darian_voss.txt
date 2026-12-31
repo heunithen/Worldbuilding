@@ -26,8 +26,8 @@ Gran espada +5, 2d6+3 cortante (Graze); debe guardar el escudo, CA 17.
 Jabalina +5, 1d6+3 perforante, alcance 9/36 m (Slow).
 
 ## Equipo
-Cota de malla, escudo (comprado por 10 po), mangual, gran espada, 8 jabalinas, paquete de explorador de mazmorras, lanza, arco corto, 20 flechas, aljaba, juego a elección, útiles de sanador y ropas de viaje.
-Dinero: 8 po. Idiomas: común, enano y gigante.
+Cota de malla, escudo (comprado por 10 po), mangual, gran espada, 8 jabalinas, paquete de explorador de mazmorras, lanza, arco corto, 20 flechas, aljaba, juego (tipo por elegir), útiles de sanador y ropas de viaje.
+Dinero: 8 po. Idiomas: común, enano y gigante. Queda pendiente elegir el tipo de juego asociado a su competencia del trasfondo Soldado.
 
 Historia y procedencia quedan por definir durante la partida.
 
