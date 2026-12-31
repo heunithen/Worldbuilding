@@ -1,0 +1,35 @@
+# Kael Thorn
+
+Jugador: Martín (Curioso)
+Especie: Elfo de los bosques. Clase: Pícaro 1. Trasfondo: Guía.
+Función: exploración, infiltración e investigación.
+
+## Características
+FUE 8 (-1), DES 17 (+3), CON 15 (+2), INT 12 (+1), SAB 13 (+1), CAR 10 (+0).
+Conjunto estándar 15, 14, 13, 12, 10, 8; ajustes del trasfondo +2 Destreza y +1 Constitución.
+
+## Estadísticas
+PG 10/10 (1d8). CA 14 con armadura de cuero. Iniciativa +3. Velocidad 10,5 m. Competencia +2.
+Salvaciones: Destreza +5, Inteligencia +3.
+Habilidades: Acrobacias +5, Engaño +2, Investigación +3, Percepción +5, Sigilo +7, Supervivencia +3, Perspicacia +3.
+Pericia: Sigilo y Percepción.
+
+## Rasgos
+- Ataque furtivo: +1d6 una vez por turno con arma sutil o a distancia si tiene ventaja; también sin ventaja si un aliado está a 1,5 m del objetivo, no está Incapacitado y Kael no tiene desventaja.
+- Jerga de ladrones y un idioma adicional.
+- Maestría: daga (Nick), arco corto (Vex).
+- Iniciado en la magia (druida): trucos Guía y Látigo de espinas; Buenas bayas una vez gratis por descanso largo; aptitud Sabiduría.
+- Elfo de los bosques: velocidad 10,5 m; truco Saber druídico; ventaja contra Hechizado; competencia en Perspicacia; Trance (descanso largo en 4 horas); visión en la oscuridad 18 m.
+
+## Magia
+Trucos: Saber druídico, Guía y Látigo de espinas.
+Buenas bayas: una vez gratis por descanso largo. Aptitud Sabiduría; CD 11; ataque +3.
+
+## Ataques y equipo
+Espada corta +5, 1d6+3 perforante. Daga +5, 1d4+3 perforante, alcance 6/18 m (Nick). Arco corto +5, 1d6+3 perforante, alcance 24/96 m (Vex).
+Armadura de cuero, 2 dagas, espada corta, arco corto, 20 flechas, aljaba, herramientas de ladrón, paquete de ladrón y herramientas de cartógrafo.
+Dinero: 58 po. Idiomas: común, élfico, silvano y jerga de ladrones.
+
+Su pasado y procedencia quedan por definir durante la partida.
+
+Referencias: Manual del Jugador 2024, Pícaro pp. 167–170; Guía p. 184; Elfo pp. 190–191; Iniciado en la magia, capítulo 5.
