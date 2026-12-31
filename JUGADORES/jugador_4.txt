@@ -1,6 +1,7 @@
-JUGADOR 4 — COLABORADOR
+JUGADOR 4 — SEBASTIÁN
 
 IDENTIDAD PERMANENTE
+Nombre: Sebastián
 Número: 4
 Personalidad: Colaborador
 
