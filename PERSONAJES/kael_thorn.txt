@@ -16,10 +16,10 @@ Pericia: Sigilo y Percepción.
 
 ## Rasgos
 - Ataque furtivo: +1d6 una vez por turno con arma sutil o a distancia si tiene ventaja; también sin ventaja si un aliado está a 1,5 m del objetivo, no está Incapacitado y Kael no tiene desventaja.
-- Jerga de ladrones y un idioma adicional.
+- Jerga de ladrones y un idioma adicional: Sylvano.
 - Maestría: daga (Nick), arco corto (Vex).
 - Iniciado en la magia (druida): trucos Guía y Látigo de espinas; Buenas bayas una vez gratis por descanso largo; aptitud Sabiduría.
-- Elfo de los bosques: velocidad 10,5 m; truco Saber druídico; ventaja contra Hechizado; competencia en Perspicacia; Trance (descanso largo en 4 horas); visión en la oscuridad 18 m.
+- Elfo de los bosques: velocidad 10,5 m; Saber druídico; ventaja contra Hechizado; competencia en Perspicacia; Trance (descanso largo en 4 horas); visión en la oscuridad 18 m.
 
 ## Magia
 Trucos: Saber druídico, Guía y Látigo de espinas.
@@ -28,7 +28,7 @@ Buenas bayas: una vez gratis por descanso largo. Aptitud Sabiduría; CD 11; ataq
 ## Ataques y equipo
 Espada corta +5, 1d6+3 perforante. Daga +5, 1d4+3 perforante, alcance 6/18 m (Nick). Arco corto +5, 1d6+3 perforante, alcance 24/96 m (Vex).
 Armadura de cuero, 2 dagas, espada corta, arco corto, 20 flechas, aljaba, herramientas de ladrón y paquete de ladrón. Tiene competencia con herramientas de cartógrafo por su trasfondo, pero no las posee: eligió el equipo alternativo de 50 po.
-Dinero: 58 po. Idiomas: común, élfico y enano; además conoce la jerga de ladrones. Le falta elegir el idioma adicional que concede el rasgo Jerga de ladrones.
+Dinero: 58 po. Idiomas: común, élfico, enano y sylvano; además conoce la jerga de ladrones.
 
 Su pasado y procedencia quedan por definir durante la partida.
 
