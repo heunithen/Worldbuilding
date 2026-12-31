@@ -5,7 +5,7 @@ Especie: Aasimar. Clase: Paladín 1. Trasfondo: Acólito.
 Función: combatiente de apoyo y curación.
 
 ## Características
-FUE 15 (+2), DES 10 (+0), CON 12 (+1), INT 8 (-1), SAB 14 (+2), CAR 17 (+3).
+FUE 14 (+2), DES 10 (+0), CON 12 (+1), INT 8 (-1), SAB 14 (+2), CAR 17 (+3).
 Conjunto estándar 15, 14, 13, 12, 10, 8; ajustes del trasfondo +2 Carisma y +1 Sabiduría.
 
 ## Estadísticas
