@@ -1,0 +1,34 @@
+# Darian Voss
+
+Jugador: Diego (Prudente)
+Especie: Enano. Clase: Guerrero 1. Trasfondo: Soldado.
+Función: primera línea y defensa.
+
+## Características
+FUE 17 (+3), DES 12 (+1), CON 15 (+2), INT 10 (+0), SAB 13 (+1), CAR 8 (-1).
+Conjunto estándar 15, 14, 13, 12, 10, 8; ajustes del trasfondo +2 Fuerza y +1 Constitución.
+
+## Estadísticas
+PG 13/13 (1d10; incluye Aguante enano). CA 19 con cota de malla, escudo y Defensa. Iniciativa +1. Velocidad 9 m. Competencia +2.
+Salvaciones: Fuerza +5, Constitución +4.
+Habilidades: Acrobacias +3, Atletismo +5, Intimidación +1, Percepción +3.
+
+## Rasgos
+- Estilo de combate Defensa: +1 CA mientras lleve armadura.
+- Tomar aliento: dos usos; acción adicional para recuperar 1d10+1 PG; recupera un uso en descanso corto y todos en descanso largo.
+- Maestría: gran espada (Graze), mangual (Sap), jabalina (Slow).
+- Dote Atacante salvaje: una vez por turno al impactar con un arma, tira dos veces los dados de daño y elige el resultado.
+- Enano: sentido de vibraciones 18 m sobre piedra, dos usos por descanso largo; +1 PG máximo por nivel; resistencia al veneno y ventaja contra Envenenado; visión en la oscuridad 36 m.
+
+## Ataques
+Mangual +5, 1d8+3 contundente (Sap).
+Gran espada +5, 2d6+3 cortante (Graze); debe guardar el escudo, CA 17.
+Jabalina +5, 1d6+3 perforante, alcance 9/36 m (Slow).
+
+## Equipo
+Cota de malla, escudo (comprado por 10 po), mangual, gran espada, 8 jabalinas, paquete de explorador de mazmorras, lanza, arco corto, 20 flechas, aljaba, juego a elección, útiles de sanador y ropas de viaje.
+Dinero: 8 po. Idiomas: común, enano y gigante.
+
+Historia y procedencia quedan por definir durante la partida.
+
+Referencias: Manual del Jugador 2024, Guerrero pp. 114–116; Soldado p. 185; Enano pp. 190–191; dote Atacante salvaje, capítulo 5.
