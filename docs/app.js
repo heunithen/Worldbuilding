@@ -1,0 +1,16 @@
+const data=window.CRONICAS, main=document.getElementById('contenido');
+const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
+const link=(label,hash,cls)=>{const a=el('a',label,cls);a.href=hash;return a};
+const title=(s)=>main.append(el('h1',s));
+const back=(s,h)=>main.append(link(s,h,'back'));
+const para=(s,cls)=>main.append(el('p',s,cls));
+const ornament=()=>main.append(el('div','◆  ❦  ◆','ornament'));
+function cards(items,kind){const g=el('div',undefined,'grid');for(const item of items){const a=link('', '#'+kind+'/'+encodeURIComponent(item.id),'entry');a.append(el('h3',item.titulo||item.nombre));if(item.descripcion||item.resumen)a.append(el('p',item.descripcion||item.resumen));g.append(a)}main.append(g)}
+function render(){main.replaceChildren();const [section='inicio',id='',chapter='']=location.hash.slice(1).split('/').map(decodeURIComponent);
+if(section==='inicio'||!section){title('Crónicas del Mundo');para('Biblioteca de aventuras','subtitle');ornament();main.append(el('h2','Libros'));if(data.libros.length)cards(data.libros,'libro');else para('Aún no hay campañas narradas.');main.append(el('h2','Archivo de personajes'));main.append(link('Consultar personajes y PNJ →','#personajes'));return}
+if(section==='libros'){title('Biblioteca');ornament();if(data.libros.length)cards(data.libros,'libro');else para('Aún no hay libros publicados.');return}
+if(section==='personajes'){title('Archivo de personajes');ornament();if(data.personajes.length)cards(data.personajes,'personaje');else para('Todavía no hay personajes registrados.');return}
+if(section==='libro'){const b=data.libros.find(x=>x.id===id);if(!b)return missing();if(chapter){const c=(b.capitulos||[]).find(x=>x.id===chapter);if(!c)return missing();back('← Índice del libro','#libro/'+encodeURIComponent(id));title(c.titulo);ornament();const r=el('article',undefined,'reading');for(const p of (c.texto||'').split(/\n\s*\n/))r.append(el('p',p));main.append(r);const cs=b.capitulos||[],i=cs.indexOf(c);if(i>0)main.append(link('← Anterior','#libro/'+encodeURIComponent(id)+'/'+encodeURIComponent(cs[i-1].id)));if(i+1<cs.length)main.append(link('Siguiente →','#libro/'+encodeURIComponent(id)+'/'+encodeURIComponent(cs[i+1].id)));return}
+back('← Biblioteca','#libros');title(b.titulo);if(b.descripcion)para(b.descripcion,'subtitle');ornament();main.append(el('h2','Índice'));const list=el('ol',undefined,'toc');for(const c of b.capitulos||[]){const li=el('li');li.append(link(c.titulo,'#libro/'+encodeURIComponent(id)+'/'+encodeURIComponent(c.id)));list.append(li)}main.append(list);if(!list.children.length)para('Sin capítulos todavía.');return}
+if(section==='personaje'){const p=data.personajes.find(x=>x.id===id);if(!p)return missing();back('← Archivo de personajes','#personajes');title(p.nombre);ornament();for(const [k,label] of [['tipo','Tipo'],['resumen','Resumen'],['apariciones','Apariciones'],['relaciones','Relaciones'],['estado','Estado']])if(p[k]){main.append(el('h2',label));para(p[k])}return}missing()}
+function missing(){title('Página no encontrada');main.append(link('Volver al inicio','#inicio'))}window.addEventListener('hashchange',render);render();
