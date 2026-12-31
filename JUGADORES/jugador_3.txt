@@ -1,6 +1,7 @@
-JUGADOR 3 — CURIOSO
+JUGADOR 3 — MARTÍN
 
 IDENTIDAD PERMANENTE
+Nombre: Martín
 Número: 3
 Personalidad: Curioso
 
