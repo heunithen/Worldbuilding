@@ -28,7 +28,7 @@ Espacios: 2 de nivel 1. Aptitud Sabiduría; CD 13; ataque +5.
 ## Ataques y equipo
 Maza +3, 1d6+1 contundente. Llama sagrada: CD 13, 1d8 radiante, salvación de Destreza.
 Armadura de escamas, escudo, maza, símbolo sagrado, paquete de sacerdote, bastón, útiles de herborista, 3 frascos de aceite, lámpara, libro de filosofía, petate y ropas de viaje.
-Dinero: 23 po. Idiomas: común, celestial y mediano.
+Dinero: 23 po. Idiomas: común, mediano y enano.
 
 Deidad, creencias concretas y procedencia quedan por definir durante la partida.
 
