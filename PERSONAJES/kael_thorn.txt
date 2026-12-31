@@ -28,7 +28,7 @@ Buenas bayas: una vez gratis por descanso largo. Aptitud Sabiduría; CD 11; ataq
 ## Ataques y equipo
 Espada corta +5, 1d6+3 perforante. Daga +5, 1d4+3 perforante, alcance 6/18 m (Nick). Arco corto +5, 1d6+3 perforante, alcance 24/96 m (Vex).
 Armadura de cuero, 2 dagas, espada corta, arco corto, 20 flechas, aljaba, herramientas de ladrón, paquete de ladrón y herramientas de cartógrafo.
-Dinero: 58 po. Idiomas: común, élfico, silvano y jerga de ladrones.
+Dinero: 58 po. Idiomas: común, élfico y enano; además conoce la jerga de ladrones.
 
 Su pasado y procedencia quedan por definir durante la partida.
 
